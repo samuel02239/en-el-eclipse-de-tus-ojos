@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="marfil">
+<head>
+<meta charset="utf-8">
+<title>En el eclipse de tus ojos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080a22">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Una novela romántica, escrita como regalo.">
+<meta property="og:title" content="En el eclipse de tus ojos">
+<meta property="og:description" content="Una historia de amor. Un regalo para ti.">
+<meta property="og:type" content="book">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌘</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/letter.css">
+<link rel="stylesheet" href="css/library.css">
+<link rel="stylesheet" href="css/reader.css">
+<link rel="stylesheet" href="css/lunita.css">
+<link rel="stylesheet" href="css/universe.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-screen="intro">
+<canvas id="cosmos" aria-hidden="true"></canvas>
+<div id="velo" aria-hidden="true"></div>
+<div id="barra" aria-hidden="true"></div>
+
+<!-- Controles flotantes: sonido y ajustes -->
+<div class="hud" id="hud">
+  <button class="btn-icono" id="btnSonido" type="button" aria-pressed="false" aria-label="Activar sonido">
+    <svg class="ico-son" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.6v12.8l-4.8-3.9H4z" fill="currentColor"/><path class="ondas" d="M15.2 9a4.2 4.2 0 0 1 0 6M17.6 6.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path class="mute" d="M16 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+  </button>
+  <button class="btn-icono" id="btnAjustes" type="button" aria-label="Ajustes" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.4 2.6 2.9-.6.6 2.9 2.6 1.4-1.3 2.2 1.3 2.2-2.6 1.4-.6 2.9-2.9-.6L12 20.5l-1.4-2.6-2.9.6-.6-2.9-2.6-1.4L5.8 12 4.5 9.8l2.6-1.4.6-2.9 2.9.6z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+  </button>
+</div>
+
+<main id="main">
+<!-- ===================== 1. PORTADA / REGALO ===================== -->
+<section id="intro" class="screen on" aria-labelledby="tituloIntro">
+  <button class="skip" id="saltarIntro" type="button">Saltar introducción <span aria-hidden="true">›</span></button>
+  <button class="secreto-estrella" type="button" data-secreto="cielo" aria-label="Una estrella escondida">✦</button>
+  <div class="intro-escena">
+    <div class="eclipse-anchor" id="eclIntro"><div class="eclipse-css" aria-hidden="true"></div></div>
+    <div class="intro-textos">
+      <p class="kicker" id="introKicker">Una historia de amor</p>
+      <h1 class="titulo-cine script oro" id="tituloIntro" tabindex="-1" data-foco>En el eclipse<br>de tus ojos</h1>
+      <div class="orn" id="introOrn" aria-hidden="true">♥</div>
+      <p class="dedic" id="para"></p>
+    </div>
+
+    <div class="sobre-escena" id="sobre" role="button" tabindex="0" aria-label="Abrir el regalo">
+      <div class="sobre-flota">
+        <div class="sobre" id="sobre3d">
+          <div class="sb-trasera"></div>
+          <div class="sb-carta"><span class="script sb-para"></span><i></i><i></i><i></i></div>
+          <svg class="sb-bolsillo" viewBox="0 0 300 192" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="sbFrente" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeed6"/><stop offset="1" stop-color="#ecd2a6"/></linearGradient>
+              <linearGradient id="sbOro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e2ae"/><stop offset=".5" stop-color="#c99443"/><stop offset="1" stop-color="#f3d38f"/></linearGradient>
+            </defs>
+            <path d="M0 0 L150 112 L300 0 L300 186 Q300 192 294 192 L6 192 Q0 192 0 186 Z" fill="url(#sbFrente)"/>
+            <path d="M0 192 L126 98 M300 192 L174 98" stroke="#c9a46a" stroke-opacity=".55" stroke-width="1" vector-effect="non-scaling-stroke" fill="none"/>
+            <path d="M0 0 L150 112 L300 0" stroke="url(#sbOro)" stroke-width="1.2" vector-effect="non-scaling-stroke" fill="none"/>
+            <rect x="6" y="6" width="288" height="180" rx="4" fill="none" stroke="url(#sbOro)" stroke-opacity=".7" stroke-width="1" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <div class="sb-solapa">
+            <div class="sb-cara sb-fuera"><svg viewBox="0 0 300 118" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H300 L158 112 Q150 118 142 112 Z" fill="url(#sbFrente)" stroke="url(#sbOro)" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg></div>
+            <div class="sb-cara sb-dentro"><svg viewBox="0 0 300 118" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="sbForro" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#151a3d"/><path d="M8 4l.9 2.6 2.6.9-2.6.9L8 11l-.9-2.6L4.5 7.5l2.6-.9z" fill="#ecc47e" opacity=".55"/></pattern></defs><path d="M0 0 H300 L158 112 Q150 118 142 112 Z" fill="url(#sbForro)" stroke="#ecc47e" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></div>
+          </div>
+          <div class="sb-sello"><div class="sb-sello-izq"></div><div class="sb-sello-der"></div></div>
+          <span class="sb-brillo" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="sobre-sombra" aria-hidden="true"></div>
+    </div>
+    <p class="hint" id="introHint">Toca el sobre para abrirlo</p>
+    <button class="btn-linea" id="irBiblioteca" type="button" hidden>Ir directo a la biblioteca</button>
+  </div>
+</section>
+
+<!-- ===================== 2. CARTA ===================== -->
+<section id="carta" class="screen" hidden aria-labelledby="cartaPara">
+  <div class="carta-escena">
+    <article class="carta" id="cartaDoc">
+      <span class="esq esq-1" aria-hidden="true"></span><span class="esq esq-2" aria-hidden="true"></span>
+      <span class="esq esq-3" aria-hidden="true"></span><span class="esq esq-4" aria-hidden="true"></span>
+      <h2 class="carta-saludo script" id="cartaPara" tabindex="-1" data-foco></h2>
+      <div class="carta-orn" aria-hidden="true">❦</div>
+      <div class="carta-txt" id="cartaTxt"></div>
+      <p class="carta-firma script" id="cartaFirma"></p>
+      <button class="carta-sello" type="button" data-secreto="sello" aria-label="Sello de cera: tócalo"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="csG" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#b8334f"/><stop offset=".6" stop-color="#7d1832"/><stop offset="1" stop-color="#4a0d1e"/></radialGradient></defs><path d="M50 4c8 0 10 5 17 7s13 1 17 8-1 12 2 18 8 9 6 16-8 8-10 15 1 13-6 17-12 0-18 4-8 9-16 9-10-5-16-9-13 0-18-4-3-11-6-17-9-9-9-16 5-10 6-16-4-12 0-18 10-6 17-8S42 4 50 4z" fill="url(#csG)"/><circle cx="50" cy="50" r="29" fill="none" stroke="#e8909f" stroke-opacity=".3"/><path d="M50 66c-15-11-17-22-9-26 5-2 8 1 9 4 1-3 4-6 9-4 8 4 6 15-9 26z" fill="#5e1024" stroke="#c4566f" stroke-opacity=".6"/><ellipse cx="38" cy="30" rx="10" ry="5" fill="#fff" opacity=".16" transform="rotate(-30 38 30)"/></svg></button>
+    </article>
+  </div>
+  <button class="btn-oro" id="entrar" type="button">Entrar a nuestro universo</button>
+</section>
+
+<!-- ===================== 3. BIBLIOTECA ===================== -->
+<section id="lib" class="screen" hidden aria-labelledby="libTitulo">
+  <div class="lib">
+    <aside class="lib-escenario" aria-label="El libro y tu progreso">
+      <div class="lib-libro">
+        <div class="libro-host" id="libroHost"></div>
+        <div class="pedestal" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="lib-stats">
+        <div class="lib-prog"><span class="lib-pct" id="libPct">0%</span><div class="prog" aria-hidden="true"><i id="pr"></i></div></div>
+        <small id="prt">Tu historia te espera</small>
+        <small id="libUltimo" class="lib-ultimo" hidden></small>
+        <button class="btn-oro" id="seguir" type="button">Empezar a leer</button>
+        <div class="lib-links">
+          <button class="btn-linea" id="libUniverso" type="button"><span aria-hidden="true">✦</span> Nuestro universo</button>
+          <button class="btn-linea" id="libCine" type="button"><span aria-hidden="true">▶</span> Modo cine</button>
+          <button class="btn-linea" id="libGaleria" type="button" hidden><span aria-hidden="true">❀</span> Recuerdos</button>
+        </div>
+      </div>
+    </aside>
+    <div class="ind">
+      <h2 class="script oro" id="libTitulo" tabindex="-1" data-foco>Capítulos</h2>
+      <p class="tl" id="libLema"><button class="secreto-corazon" type="button" data-secreto="indice" aria-label="Un corazón escondido">♥</button></p>
+      <div id="cargando" class="cargando" role="status"><span class="spinner" aria-hidden="true"></span>Abriendo el libro…</div>
+      <div id="err" class="err" role="alert" hidden></div>
+      <ol id="lista" class="lista-caps"></ol>
+      <p class="firma" id="firma"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 4. LECTOR ===================== -->
+<section id="rd" class="screen" hidden aria-label="Lector">
+  <div class="rd-bar" id="rdBar">
+    <button class="btn-icono txt" id="atras" type="button" aria-label="Volver al índice de capítulos"><span aria-hidden="true">‹</span><span class="et">Capítulos</span></button>
+    <button class="rd-info" id="rdInfo" type="button" aria-expanded="false" aria-controls="popProg" aria-label="Ver progreso de lectura"><span id="rdCap"></span><small id="rdPct">0%</small></button>
+    <button class="btn-icono" id="tema" type="button" aria-pressed="false" aria-label="Activar modo nocturno"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.6A7.6 7.6 0 0 1 9.4 4.5a7.6 7.6 0 1 0 10.1 10.1z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></button>
+    <button class="btn-icono" id="btnTexto" type="button" aria-expanded="false" aria-controls="popTexto" aria-label="Tamaño de letra y tema de lectura"><span class="aa" aria-hidden="true">Aa</span></button>
+    <button class="btn-icono" id="btnInmersivo" type="button" aria-pressed="false" aria-label="Modo inmersivo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+    <div class="pop" id="popTexto" role="dialog" aria-label="Ajustes de lectura" hidden>
+      <p class="pop-et">Tamaño de letra</p>
+      <div class="pop-fila">
+        <button class="btn-icono" id="menos" type="button" aria-label="Letra más pequeña">A−</button>
+        <output id="tamVal" aria-live="polite">20</output>
+        <button class="btn-icono" id="mas" type="button" aria-label="Letra más grande">A+</button>
+      </div>
+      <p class="pop-et" id="temaEt">Papel</p>
+      <div class="pop-temas" role="radiogroup" aria-labelledby="temaEt">
+        <button type="button" role="radio" data-tema="marfil" aria-checked="true"><i></i>Marfil</button>
+        <button type="button" role="radio" data-tema="pergamino" aria-checked="false"><i></i>Pergamino</button>
+        <button type="button" role="radio" data-tema="noche" aria-checked="false"><i></i>Noche</button>
+      </div>
+      <div class="pop-sonido">
+        <span class="pop-et" id="popSonidoEt">Sonido</span>
+        <button type="button" class="interruptor" id="popSonido" role="switch" aria-checked="false" aria-labelledby="popSonidoEt"><i></i></button>
+      </div>
+    </div>
+    <div class="pop pop-prog" id="popProg" role="dialog" aria-label="Tu progreso" hidden>
+      <p class="pop-et">Tu progreso</p>
+      <dl>
+        <div><dt>Este capítulo</dt><dd id="ppCap">0%</dd></div>
+        <div><dt>Todo el libro</dt><dd id="ppLibro">0%</dd></div>
+        <div><dt>Capítulos leídos</dt><dd id="ppLeidos">0</dd></div>
+        <div><dt>Estrellas</dt><dd id="ppEstrellas">0</dd></div>
+      </dl>
+      <div class="prog" aria-hidden="true"><i id="ppBarra"></i></div>
+      <div class="pop-fila">
+        <button class="btn-linea" id="ppConst" type="button">Ver constelación</button>
+        <button class="btn-linea" id="ppIndice" type="button">Índice</button>
+      </div>
+    </div>
+  </div>
+
+  <article class="pagina" id="pagina"></article>
+
+  <div class="rd-siguiente" id="rdSiguiente" hidden>
+    <button class="rs-btn" id="rdSiguienteBtn" type="button"><span class="rs-et"></span><span class="rs-tit script"></span><span class="rs-flecha" aria-hidden="true">→</span></button>
+  </div>
+
+  <nav class="nav" aria-label="Navegación entre capítulos">
+    <button class="btn-linea" id="ant" type="button"><span aria-hidden="true">‹</span> Anterior</button>
+    <span class="nav-pos" id="navPos"></span>
+    <button class="btn-oro" id="sig" type="button">Siguiente <span aria-hidden="true">›</span></button>
+  </nav>
+  <button class="salir-inmersivo" id="salirInmersivo" type="button" aria-label="Salir del modo inmersivo">✕</button>
+</section>
+
+<!-- ===================== 5. NUESTRO UNIVERSO ===================== -->
+<section id="universo" class="screen" hidden aria-labelledby="uniTitulo">
+  <div class="uni">
+    <div class="eclipse-anchor" id="eclUni"><div class="eclipse-css" aria-hidden="true"></div></div>
+    <h2 class="script oro" id="uniTitulo" tabindex="-1" data-foco>Nuestro universo</h2>
+    <p class="sub" id="uniSub">Cada capítulo que terminas enciende una estrella</p>
+    <div class="const-host" id="constHost"></div>
+    <div class="const-info" id="constInfo" aria-live="polite"></div>
+    <p class="uni-stats"><span id="uniEstrellas"></span><span class="sep" aria-hidden="true">·</span><span id="uniSecretos"></span></p>
+    <div class="uni-acciones">
+      <button class="btn-oro" id="uniCarta" type="button"><span class="cand" aria-hidden="true"></span> Carta especial</button>
+      <button class="btn-linea" id="uniCine" type="button"><span aria-hidden="true">▶</span> Modo cine</button>
+      <button class="btn-linea" id="uniGaleria" type="button" hidden><span aria-hidden="true">❀</span> Recuerdos</button>
+      <button class="btn-linea" id="uniVolver" type="button"><span aria-hidden="true">‹</span> Volver a los capítulos</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 6. FINAL ===================== -->
+<section id="final" class="screen" hidden aria-labelledby="finTitulo">
+  <div class="fin">
+    <div class="eclipse-anchor" id="eclFin"><div class="eclipse-css" aria-hidden="true"></div></div>
+    <h2 class="fin-pdf-tit script" id="finPdfTit" tabindex="-1" data-foco>Continuará…</h2>
+    <p class="fin-pdf-lema" id="finPdfLema"></p>
+    <div class="fin-escena" id="finEscena">
+      <div class="fin-libro" id="finLibro"></div>
+      <div class="fin-const" id="finConst2"></div>
+    </div>
+    <p class="fin-texto" id="finTexto"></p>
+    <p class="fin-titulo script oro" id="finTitulo"></p>
+    <p class="fin-firma script" id="finFirma"></p>
+    <div class="fin-acciones" id="finAcciones">
+      <button class="btn-oro" id="finReleer" type="button">Volver a leer</button>
+      <button class="btn-linea" id="finCaps" type="button">Regresar a los capítulos</button>
+      <button class="btn-linea" id="finConst" type="button"><span aria-hidden="true">✦</span> Ver la constelación</button>
+      <button class="btn-linea" id="finCarta" type="button"><span class="cand" aria-hidden="true"></span> Abrir una carta especial</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- MASCOTA: Lunita, un pequeño eclipse con gafas -->
+<div id="lunita" role="button" tabindex="0" aria-label="Lunita, tu compañera de lectura">
+  <div id="dice" role="status" aria-live="polite"></div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript><p class="noscript">Esta experiencia necesita JavaScript activado para abrir el regalo. 💛</p></noscript>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+<script src="js/config.js" defer></script>
+<script src="js/progress.js" defer></script>
+<script src="js/performance.js" defer></script>
+<script src="js/audio.js" defer></script>
+<script src="js/effects.js" defer></script>
+<script src="js/3d/particles.js" defer></script>
+<script src="js/3d/eclipse.js" defer></script>
+<script src="js/3d/book.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script src="js/pdfbook.js" defer></script>
+<script src="js/lunita.js" defer></script>
+<script src="js/secrets.js" defer></script>
+<script src="js/constellation.js" defer></script>
+<script src="js/gallery.js" defer></script>
+<script src="js/cinema.js" defer></script>
+<script src="js/intro.js" defer></script>
+<script src="js/letter.js" defer></script>
+<script src="js/library.js" defer></script>
+<script src="js/reader.js" defer></script>
+<script src="js/final.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

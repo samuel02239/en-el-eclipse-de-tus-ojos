@@ -1,0 +1,34 @@
+AQUÍ VA EL LIBRO
+================
+
+Esta carpeta guarda el PDF que lee la página:
+
+    En_el_eclipse_de_tus_ojos.pdf
+
+Para actualizar el libro (por ejemplo, con capítulos nuevos):
+
+  1. Exporta el libro a PDF con el MISMO nombre de siempre.
+  2. Reemplaza el archivo de esta carpeta por el nuevo.
+  3. Si la página está en GitHub Pages, sube el archivo nuevo al repositorio.
+
+No hay que tocar nada más. La página vuelve a leer el PDF, arma el índice,
+la constelación y el progreso con los capítulos nuevos, y conserva lo que
+ya se había leído. Lunita avisa que hay capítulos nuevos.
+
+Formato que debe respetar el PDF (el mismo de ahora):
+
+  - Página 1: la portada (se usa como tapa del libro).
+  - Una página que empieza con «Dedicatoria».
+  - Cada capítulo empieza en una página nueva:
+        línea 1: CAPÍTULO DIECIOCHO   (la palabra CAPÍTULO al inicio)
+        línea 2: el título del capítulo
+        después: el versículo, con la referencia en la última línea
+  - Las páginas siguientes son el texto del capítulo.
+  - La última página empieza con «Continuará…».
+
+Importante: agrega los capítulos nuevos AL FINAL (antes de «Continuará…»).
+Si se meten en medio o se cambia el orden, el progreso guardado podría
+quedar marcado en el capítulo equivocado.
+
+Si alguna vez quieres cambiar el nombre del archivo, cambia también la
+línea  pdf: 'pdf/...'  en js/config.js.

@@ -1,0 +1,9 @@
+Pon aquí las fotos de la galería «Nuestros recuerdos» (JPG o WebP).
+
+Luego agrégalas en js/config.js, dentro de galeria.fotos:
+
+  fotos: [
+    { src: 'assets/images/recuerdo-1.jpg', pie: 'El campamento' }
+  ]
+
+Si la lista está vacía, la galería no aparece.

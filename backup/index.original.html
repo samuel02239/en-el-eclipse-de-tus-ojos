@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>En el eclipse de tus ojos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080a22">
+<meta name="description" content="Una novela romántica, escrita como regalo.">
+<meta property="og:title" content="En el eclipse de tus ojos">
+<meta property="og:description" content="Una historia de amor. Un regalo para ti.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌘</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--n1:#080a22;--n2:#1b1038;--oro:#ecc47e;--oro2:#b98a3e;--rosa:#e8909f;--vino:#7d1832;--marfil:#fbf1de;
+--serif:'Cormorant Garamond',Georgia,serif;--script:'Pinyon Script','Brush Script MT',cursive}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--serif);color:var(--marfil);font-size:clamp(17px,.5vw + 15px,21px);min-height:100vh;min-height:100dvh;-webkit-text-size-adjust:100%;
+background:radial-gradient(ellipse 80% 50% at 85% 0%,#44256b 0%,transparent 60%),radial-gradient(ellipse 70% 50% at 0% 100%,#5c1a3d 0%,transparent 60%),linear-gradient(var(--n1),var(--n2));background-attachment:fixed;overflow-x:hidden}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.p{position:absolute;top:-30px;width:10px;height:14px;border-radius:100% 0 100% 0;background:linear-gradient(#f6b0be,#c2475f);animation:cae linear infinite;opacity:.7}
+@keyframes cae{to{transform:translate(60px,110vh) rotate(540deg)}}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+main{position:relative;z-index:1;max-width:1020px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 150px max(18px,env(safe-area-inset-left))}
+.script{font-family:var(--script);font-weight:400}
+.oro{background:linear-gradient(100deg,#f8e2ae,#e3b45f 45%,#fff0c4 60%,#c99443);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{text-align:center;font-style:italic;color:#f3b8c3;letter-spacing:.02em}
+.orn{display:flex;align-items:center;gap:14px;justify-content:center;margin:18px auto;color:var(--oro);max-width:300px}
+.orn::before,.orn::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--oro))}.orn::after{transform:scaleX(-1)}
+.screen{display:none}.screen.on{display:block;animation:ent .8s ease both}
+@keyframes ent{from{opacity:0;transform:translateY(14px)}}
+.btn{font:600 19px var(--serif);color:#2a1a10;background:linear-gradient(#f6d796,#d9a64f);border:0;border-radius:50px;padding:13px 34px;cursor:pointer;box-shadow:0 8px 22px #d9a64f33,inset 0 1px #fff8;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px #d9a64f55,inset 0 1px #fff8}
+.btn.suave{background:#ffffff0d;color:var(--oro);border:1px solid #ecc47e66;box-shadow:none;padding:9px 22px;font-size:17px;backdrop-filter:blur(6px)}
+.btn:disabled{opacity:.3;cursor:default;transform:none}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+/* intro */
+#intro{text-align:center;padding-top:3vh}
+.eclipse{position:relative;width:clamp(104px,30vw,150px);aspect-ratio:1;margin:0 auto 28px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#14143a,#03030f);
+box-shadow:0 0 0 2px #ffe9b8,0 0 30px 8px #ecc47eaa,0 0 90px 30px #e8909f55,0 0 180px 60px #7d3fb344;animation:resp 6s ease-in-out infinite}
+.eclipse::before{content:"";position:absolute;inset:-34px;border-radius:50%;background:conic-gradient(from 0deg,transparent,#ecc47e55,transparent 30%,#e8909f44,transparent 60%,#ecc47e55,transparent);filter:blur(10px);animation:gira 18s linear infinite;z-index:-1}
+@keyframes gira{to{transform:rotate(360deg)}}@keyframes resp{50%{box-shadow:0 0 0 2px #ffe9b8,0 0 44px 14px #ecc47ecc,0 0 110px 40px #e8909f66,0 0 200px 70px #7d3fb355}}
+#intro h1{font-size:clamp(52px,12vw,96px);line-height:1;padding:6px 0 10px}
+.sobre{margin:30px auto 10px;width:min(330px,82vw);cursor:pointer;filter:drop-shadow(0 22px 28px #000a);transition:transform .35s}
+.sobre:hover{transform:translateY(-6px) rotate(-1.5deg)}.sobre svg{width:100%;display:block}
+.carta{position:relative;background:linear-gradient(#fff8ea,#f3dfbf);color:#4a2630;border-radius:4px;padding:44px 38px;margin:20px auto 30px;max-width:540px;text-align:left;line-height:1.65;font-size:21px;
+box-shadow:0 30px 60px #000a,inset 0 0 60px #c9944322;border:1px solid #d9b07a}
+.carta::after{content:"";position:absolute;inset:8px;border:1px solid #8c1d3a33;pointer-events:none}
+.carta .script{color:var(--vino);font-size:46px;display:block;margin-bottom:10px}
+/* biblioteca */
+.lib{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:52px;align-items:start;margin-top:10px}
+.lado{position:sticky;top:28px;text-align:center}
+#portada{perspective:1000px;margin-bottom:26px}
+#portada canvas{width:100%;border-radius:4px 10px 10px 4px;box-shadow:-10px 0 0 -4px #0006,0 30px 60px #000c,0 0 80px #ecc47e22;transform:rotateY(-12deg);transition:transform .5s;display:block}
+#portada:hover canvas{transform:rotateY(-2deg) scale(1.02)}
+.prog{height:4px;background:#ffffff1f;border-radius:4px;margin:18px 0 6px;overflow:hidden}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--rosa),var(--oro));width:0;transition:width .6s}
+.lado small{display:block;color:#f3b8c3;font-style:italic;margin-bottom:18px;font-size:16px}
+.ind h2{font-size:clamp(40px,9vw,52px);text-align:left}.ind .tl{color:#f3b8c3;font-style:italic;margin-bottom:22px}
+.cap{display:flex;gap:18px;align-items:center;width:100%;text-align:left;color:var(--marfil);font:inherit;cursor:pointer;background:none;border:0;border-bottom:1px solid #ecc47e26;padding:16px 8px;transition:background .25s,padding .25s}
+.cap:hover{background:linear-gradient(90deg,#ecc47e1c,transparent);padding-left:18px}
+.cap .n{font-family:var(--script);font-size:40px;line-height:1;min-width:44px;text-align:center;color:var(--oro)}
+.cap b{display:block;font-size:clamp(20px,4.6vw,24px);font-weight:600}.cap i{display:block;font-size:16px;color:#f3b8c3aa;margin-top:2px}
+.cap .h{margin-left:auto;font-size:18px;color:var(--rosa);opacity:.18}.cap.leido .h{opacity:1}
+/* lector */
+#rd{max-width:760px;margin:0 auto}
+#barra{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--rosa),var(--oro));z-index:9;box-shadow:0 0 10px var(--oro)}
+#rd .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px}
+.pagina{position:relative;background:radial-gradient(ellipse at 50% 0%,#fffaf0,#f6e5c8 70%,#ecd3aa);color:#3b2230;border-radius:3px 8px 8px 3px;padding:clamp(34px,7vw,76px) clamp(26px,7vw,80px);
+box-shadow:0 40px 80px #000b,inset 8px 0 18px -8px #8c5a2a55,inset 0 0 90px #c9944330;border:1px solid #d9b07a;animation:pasa .7s ease both}
+.pagina::after{content:"";position:absolute;inset:12px;border:1px solid #8c1d3a2e;border-radius:2px;pointer-events:none}
+@keyframes pasa{from{opacity:0;transform:translateX(18px) rotateY(-4deg)}}
+.pagina .num{font-style:italic;text-align:center;color:#8c1d3a;font-size:1.05em;letter-spacing:.05em}
+.pagina h2{font-family:var(--script);font-weight:400;font-size:clamp(46px,10vw,70px);text-align:center;color:var(--vino);line-height:1.05;margin:4px 0 6px}
+.pagina .orn{color:#b0803a;margin:14px auto 18px}.pagina .orn::before{background:linear-gradient(90deg,transparent,#b0803a)}.pagina .orn::after{background:linear-gradient(90deg,transparent,#b0803a)}
+.pagina blockquote{font-style:italic;text-align:center;color:#7a4a58;margin:0 auto 34px;max-width:420px;font-size:.92em;line-height:1.5}
+.pagina blockquote span{display:block;font-size:.85em;margin-top:6px;font-style:normal;color:#8c1d3a}
+.pagina p{line-height:1.78;margin-bottom:1.05em;text-align:justify;hyphens:auto;text-indent:1.4em}
+.pagina p:first-of-type{text-indent:0}
+.pagina p:first-of-type::first-letter{font-family:var(--script);font-size:4em;float:left;line-height:.78;padding:6px 10px 0 0;color:var(--vino)}
+.pagina p.dl{text-align:left;text-indent:0;padding-left:1.1em;font-style:italic}.pagina p.dl::first-letter{all:unset}
+.pagina .fin{text-align:center;padding:6vh 0}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:26px}
+/* mascota */
+#mascota{position:fixed;right:14px;bottom:12px;z-index:8;width:118px;cursor:pointer;animation:flota 4.5s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-10px) rotate(2deg)}}
+#mascota svg{width:100%;display:block;filter:drop-shadow(0 8px 14px #000a)}
+#dice{position:absolute;right:96px;bottom:84px;width:210px;background:var(--marfil);color:#4a2630;border-radius:18px 18px 4px 18px;padding:11px 15px;font-size:17px;line-height:1.3;box-shadow:0 10px 26px #0007;opacity:0;transform:scale(.9);transform-origin:bottom right;transition:.35s;pointer-events:none;border:1px solid #d9b07a}
+#dice.on{opacity:1;transform:none}
+.ojo{animation:parp 5s infinite;transform-box:fill-box;transform-origin:center}@keyframes parp{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+#err{background:#ffffff14;border:1px solid #ecc47e44;border-radius:14px;padding:18px;margin-top:30px;display:none;text-align:center}
+@media(max-width:820px){.lib{grid-template-columns:1fr;gap:30px}.lado{position:static;max-width:300px;margin:0 auto}}
+@media(max-width:520px){body{font-size:18px}#mascota{width:92px}#dice{right:74px;width:176px}.carta{padding:34px 26px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* ===== RESPONSIVO ===== */
+img,canvas,svg{max-width:100%}
+.pagina,.carta,.cap b,.cap i{overflow-wrap:anywhere}
+.btn,.cap,.sobre,#mascota{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn,.btn.suave{min-height:44px}
+@media(hover:none){.btn:hover,.sobre:hover,.cap:hover,#portada:hover canvas{transform:none;padding-left:8px;background:none}#portada canvas{transform:none}}
+@media(min-width:821px) and (max-width:1024px){.lib{grid-template-columns:260px 1fr;gap:34px}}
+@media(max-width:820px){
+ .lado{width:100%;max-width:280px}
+ .lado .btn{width:100%}
+ #portada canvas{transform:none}
+ .ind h2,.ind .tl{text-align:center}
+ #rd .bar{position:sticky;top:0;z-index:7;margin:0 -18px 14px;padding:10px 18px;background:#0a0b24d9;backdrop-filter:blur(10px);border-bottom:1px solid #ecc47e22}
+}
+@media(max-width:560px){          
+ main{padding-bottom:130px}
+ .pagina{padding:34px 22px}
+ .pagina::after{inset:8px}
+ .pagina p{text-align:left;hyphens:manual;text-indent:0}
+ .carta{padding:32px 22px;margin:14px auto 24px}
+ .carta .script{font-size:38px}
+ .nav{position:sticky;bottom:0;padding:10px 0 calc(10px + env(safe-area-inset-bottom));margin-top:18px;background:linear-gradient(transparent,#0a0b24e6 40%)}
+ .nav .btn{flex:1;padding-left:12px;padding-right:12px}
+ .cap{gap:12px;padding:14px 4px}
+ .cap .n{min-width:34px;font-size:34px}
+ #mascota{width:72px;right:8px;bottom:calc(76px + env(safe-area-inset-bottom))}
+ #dice{right:0;bottom:calc(100% + 2px);width:min(210px,68vw);font-size:15px;border-radius:16px 16px 4px 16px}
+}
+@media(max-width:360px){#rd .bar .btn.suave{padding:8px 14px;font-size:15px}.btn{padding:12px 24px}}
+@media(max-height:520px) and (orientation:landscape){
+ #intro{padding-top:0}.eclipse{width:84px;margin-bottom:14px}#intro h1{font-size:46px}.sobre{width:200px;margin-top:14px}
+ #mascota{width:60px}#dice{font-size:14px}.nav{position:static}
+}
+@media(min-width:1400px){main{max-width:1160px}body{font-size:22px}}
+
+/* ===== NIVEL PRO: tipografía, movimiento y temas ===== */
+body{font-feature-settings:"kern","liga","onum";font-kerning:normal;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+.pagina h2,.ind h2,#intro h1{text-wrap:balance}
+.pagina p,.carta,.pagina blockquote{text-wrap:pretty;hanging-punctuation:first}
+.oro{background-size:220% 100%;animation:brillo 8s linear infinite}
+@keyframes brillo{to{background-position:-220% 0}}
+.eclipse{translate:calc(var(--mx,0)*18px) calc(var(--my,0)*12px);transition:translate .4s ease-out}
+#fx{translate:calc(var(--mx,0)*-12px) calc(var(--my,0)*-8px)}
+#portada canvas{transition:transform .25s ease-out}
+.cap{animation:ent .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*55ms)}
+#velo{position:fixed;inset:0;z-index:20;display:none;pointer-events:none;background:radial-gradient(circle at 50% 50%,#010108 0,#05061a 55%,#1b1038 100%)}
+.sp{position:fixed;z-index:30;pointer-events:none;width:7px;height:7px;margin:-3px;border-radius:50%;background:radial-gradient(#fff,#ecc47e 45%,transparent 70%)}
+.hb{position:fixed;z-index:30;pointer-events:none;color:var(--rosa);font-size:18px}
+.firma{font-family:var(--script);font-size:30px;text-align:center;margin-top:46px;color:var(--oro);opacity:.85}
+html[data-tema=sepia] .pagina{background:radial-gradient(ellipse at 50% 0%,#f5e6c4,#e8d0a2 85%);color:#4a3320}
+html[data-tema=noche] .pagina{background:radial-gradient(ellipse at 50% 0%,#262048,#14112b 75%);color:#e9dfca;border-color:#ecc47e55;box-shadow:0 40px 80px #000b,0 0 70px #ecc47e18}
+html[data-tema=noche] .pagina h2,html[data-tema=noche] .pagina .num,html[data-tema=noche] .pagina blockquote span,html[data-tema=noche] .pagina p:first-of-type::first-letter{color:var(--oro)}
+html[data-tema=noche] .pagina blockquote{color:#e8b9c3}
+html[data-tema=noche] .pagina::after{border-color:#ecc47e30}
+@media(prefers-reduced-motion:reduce){.oro{animation:none}}
+</style>
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+
+<main>
+<!-- REGALO -->
+<section id="intro" class="screen on">
+  <div class="eclipse"></div>
+  <p class="sub">Una historia de amor</p>
+  <h1 class="script oro">En el eclipse<br>de tus ojos</h1><div class="orn">♥</div>
+  <p class="sub" id="para"></p>
+  <div class="sobre" id="sobre" role="button" tabindex="0" aria-label="Abrir el regalo">
+    <svg viewBox="0 0 300 200"><rect x="6" y="6" width="288" height="188" rx="10" fill="#f7e1c0"/>
+    <path d="M6 14 L150 118 L294 14" fill="#eccb9d" stroke="#d9b07a" stroke-width="2"/>
+    <path d="M6 194 L112 100 M294 194 L188 100" stroke="#d9b07a" stroke-width="2" fill="none"/>
+    <path id="sello" d="M150 150c-30-22-34-44-17-52 9-4 15 1 17 7 2-6 8-11 17-7 17 8 13 30-17 52z" fill="#8c1d3a" transform="translate(0 -14)"/></svg>
+  </div>
+  <p class="sub">Toca el sobre para abrirlo</p>
+</section>
+
+<!-- CARTA -->
+<section id="carta" class="screen" style="text-align:center">
+  <div class="carta"><span class="script" id="cartaPara"></span><div id="cartaTxt"></div></div>
+  <button class="btn" id="entrar">Empezar a leer</button>
+</section>
+
+<!-- BIBLIOTECA -->
+<section id="lib" class="screen">
+  <div class="lib">
+    <aside class="lado"><div id="portada"></div>
+      <button class="btn" id="seguir">Empezar a leer</button>
+      <div class="prog"><i id="pr"></i></div><small id="prt"></small></aside>
+    <div class="ind"><h2 class="script oro">Capítulos</h2><p class="tl">Porque en tus ojos… encuentro mi universo</p>
+      <div id="cargando" class="sub">Abriendo el libro…</div><div id="err"></div><div id="lista"></div><p class="firma" id="firma"></p></div>
+  </div>
+</section>
+
+<!-- LECTOR -->
+<section id="rd" class="screen"><div id="barra"></div>
+  <div class="bar"><button class="btn suave" id="atras">Capítulos</button><span>
+    <button class="btn suave" id="tema" aria-label="Cambiar tema de lectura">◐</button>
+    <button class="btn suave" id="mas" aria-label="Letra más grande">A+</button>
+    <button class="btn suave" id="menos" aria-label="Letra más pequeña">A−</button></span></div>
+  <article class="pagina" id="pagina"></article>
+  <div class="nav"><button class="btn suave" id="ant">Anterior</button><button class="btn" id="sig">Siguiente</button></div>
+</section>
+</main>
+
+<!-- MASCOTA: Lunita, un pequeño eclipse con gafas -->
+<div id="velo" aria-hidden="true"></div>
+<div id="mascota" role="button" tabindex="0" aria-label="Lunita, tu compañera de lectura">
+  <div id="dice" role="status" aria-live="polite"></div>
+  <svg viewBox="0 0 140 150">
+    <circle cx="70" cy="72" r="62" fill="none" stroke="#f3c677" stroke-width="5" opacity=".55"/>
+    <circle cx="70" cy="72" r="56" fill="#1a1440"/>
+    <circle cx="70" cy="72" r="56" fill="none" stroke="#f3c677" stroke-width="3"/>
+    <path d="M70 16a56 56 0 0 1 0 112" fill="none" stroke="#ffe3a0" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+    <g fill="none" stroke="#2b1d4d" stroke-width="3.5"><circle cx="48" cy="70" r="16" fill="#ffffff22"/><circle cx="92" cy="70" r="16" fill="#ffffff22"/><path d="M64 68q6-5 12 0"/></g>
+    <circle class="ojo" cx="48" cy="70" r="5.5" fill="#fff3e0"/><circle class="ojo" cx="92" cy="70" r="5.5" fill="#fff3e0"/>
+    <circle cx="50" cy="68" r="2" fill="#1a1440"/><circle cx="94" cy="68" r="2" fill="#1a1440"/>
+    <ellipse cx="34" cy="92" rx="8" ry="5" fill="#ee93a6" opacity=".8"/><ellipse cx="106" cy="92" rx="8" ry="5" fill="#ee93a6" opacity=".8"/>
+    <path d="M60 96q10 10 20 0" fill="none" stroke="#fff3e0" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M70 34c-9-7-10-14-5-16 3-1 5 1 5 3 0-2 3-4 5-3 5 2 4 9-5 16z" fill="#ee4a6a"/>
+  </svg>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+/* ===== PERSONALIZA AQUÍ ===== */
+const CFG = {
+  pdf: 'En_el_eclipse_de_tus_ojos.pdf',            // nombre del PDF subido junto a este archivo
+  para: 'Cenit',
+  de: 'Samuel',
+  carta: 'Hay historias que se leen y otras que se viven. Esta es de las dos. Escribí cada página pensando en tus ojos, en tu sonrisa y en lo bonito que Dios fue con nosotros. Tómate tu tiempo; no hay prisa. Aquí te espera nuestro primer capítulo.'
+};
+/* ============================ */
+const $ = id => document.getElementById(id);
+let caps = [], actual = 0, tam = 20, leidos = new Set();
+const guarda = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} };
+const carga = (k,d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch(e){ return d; } };
+leidos = new Set(carga('leidos', []));
+
+/* pétalos y estrellas */
+(() => { const fx = $('fx');
+  for (let i=0;i<60;i++){ const s=document.createElement('i'); s.className='star'; s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`; fx.append(s); }
+  for (let i=0;i<16;i++){ const p=document.createElement('span'); p.className='p';
+    p.style.cssText=`left:${Math.random()*100}%;transform:scale(${.6+Math.random()});animation-duration:${14+Math.random()*14}s;animation-delay:${-Math.random()*20}s`; fx.append(p); }
+})();
+
+/* mascota */
+let dt; const dice = (t, ms=5000) => { const d=$('dice'); d.textContent=t; d.classList.add('on'); clearTimeout(dt); dt=setTimeout(()=>d.classList.remove('on'), ms); };
+const frases = ['Cada página fue escrita con mucho amor 💛','¿Sabías que eres su universo?','Respira hondo… y sigue leyendo 🌹','Dios escribe las historias más bonitas ✨','Aquí estoy contigo, como en las videollamadas 💕'];
+$('mascota').onclick = () => dice(frases[Math.floor(Math.random()*frases.length)]);
+
+function ver(id){ if(id==='lib'&&caps.length) pintaLista(); document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on', s.id===id)); scrollTo(0,0); }
+
+/* intro */
+$('para').textContent = `Un regalo de ${CFG.de} para ${CFG.para}`;
+$('cartaPara').textContent = `Para ti, ${CFG.para}`;
+$('cartaTxt').textContent = CFG.carta;
+const abrir = () => { ver('carta'); setTimeout(()=>dice(`¡Hola, ${CFG.para}! Soy Lunita, te acompaño a leer 🌙`,6000),600); };
+$('sobre').onclick = e => { estallido(e.clientX,e.clientY); eclipse(abrir,e); };
+$('sobre').onkeydown = e => (e.key==='Enter'||e.key===' ') && eclipse(abrir);
+$('entrar').onclick = e => eclipse(() => ver('lib'), e);
+
+/* lectura del PDF: agrupa texto en líneas y luego en párrafos */
+async function leerPdf(url){
+  const pdf = await pdfjsLib.getDocument(url).promise, paginas = [];
+  for (let n=1; n<=pdf.numPages; n++){
+    const pg = await pdf.getPage(n);
+    if (n===1){ try{ const vp = pg.getViewport({scale:1.3}), cv = document.createElement('canvas'); cv.width=vp.width; cv.height=vp.height; await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise; $('portada').append(cv); }catch(e){} }
+    const items = (await pg.getTextContent()).items.filter(i=>i.str.trim());
+    const filas = [];
+    items.forEach(i => { const y = i.transform[5], f = filas.find(f=>Math.abs(f.y-y)<3);
+      f ? f.t.push(i) : filas.push({y, t:[i]}); });
+    filas.sort((a,b)=>b.y-a.y);
+    paginas.push(filas.map(f=>f.t.sort((a,b)=>a.transform[4]-b.transform[4]).map(i=>i.str).join(' ').replace(/\s+/g,' ').trim()));
+  }
+  return paginas;
+}
+function armar(paginas){
+  const out = []; let c = null;
+  paginas.forEach(lineas => {
+    const l0 = lineas[0] || '';
+    if (/^CAP[ÍI]TULO/i.test(l0)){
+      const ep = lineas.slice(2), ref = ep.pop() || '';
+      c = {num:l0, titulo:lineas[1]||'', verso:ep.join(' '), ref, lineas:[]}; out.push(c); return;
+    }
+    if (/^Dedicatoria/i.test(l0)){ c = {num:'', titulo:'Dedicatoria', verso:'', ref:'', lineas:lineas.slice(1), ded:true}; out.push(c); c=null; return; }
+    if (/^Continuar/i.test(l0)){ out.push({fin:true, lineas}); c=null; return; }
+    if (!c) return;
+    lineas = lineas.filter(l => !/^En el eclipse de tus ojos$/i.test(l) && !/^\d+$/.test(l));
+    c.lineas.push(...lineas);
+  });
+  out.forEach(c => { if (c.fin) return;
+    const max = Math.max(...c.lineas.map(l=>l.length),1), ps = [];
+    c.lineas.forEach((l,i) => {
+      const prev = c.lineas[i-1], nuevo = !prev || /^[—«]/.test(l) || (/[.!?…»]$/.test(prev) && prev.length < max*.88);
+      nuevo ? ps.push(l) : ps[ps.length-1] += ' ' + l; });
+    c.ps = ps; });
+  return out;
+}
+
+/* biblioteca */
+function pintaLista(){
+  const lista = $('lista'); lista.innerHTML = '';
+  caps.forEach((c,i) => {
+    if (c.fin) return;
+    const b = document.createElement('button'); b.className = 'cap' + (leidos.has(i)?' leido':'');
+    const ini = c.ded ? '♥' : (c.num.match(/CAP[ÍI]TULO\s+(.+)/i)||[,''])[1].toLowerCase();
+    b.innerHTML = `<span class="n">${c.ded?'♥':i-(caps[0].ded?0:-1)}</span><span><b></b><i></i></span><span class="h">♥</span>`;
+    b.querySelector('b').textContent = c.titulo; b.querySelector('i').textContent = c.ref || (c.ded?'Para empezar':'');
+    b.style.setProperty('--i', lista.children.length); b.onclick = () => abre(i); lista.append(b);
+  });
+  const tot = caps.filter(c=>!c.fin).length, ok = [...leidos].filter(i=>caps[i]&&!caps[i].fin).length;
+  $('pr').style.width = (tot?ok/tot*100:0)+'%'; $('prt').textContent = ok ? `Has leído ${ok} de ${tot}` : 'Tu historia te espera';
+  const u = carga('ultimo',-1); $('seguir').textContent = u>=0 ? 'Continuar donde lo dejaste' : 'Empezar a leer'; $('seguir').onclick = () => abre(u>=0&&caps[u]?u:0);
+}
+function abre(i){
+  actual = i; const c = caps[i]; leidos.add(i); guarda('leidos',[...leidos]); guarda('ultimo', i);
+  const p = $('pagina'); p.innerHTML = '';
+  if (c.fin){
+    p.innerHTML = '<div class="fin"><h2 class="script">Continuará…</h2><div class="orn">♥</div><p style="text-align:center;font-style:italic">Porque en tus ojos…<br>encuentro mi universo</p></div>';
+    setTimeout(()=>dice('La historia sigue… y Dios aún no suelta la pluma 💛',7000),500);
+  } else {
+    if (c.num) p.insertAdjacentHTML('beforeend', `<div class="num">${c.num.charAt(0)+c.num.slice(1).toLowerCase()}</div>`);
+    const h = document.createElement('h2'); h.textContent = c.titulo; p.append(h); const min = Math.max(1, Math.round(c.ps.join(' ').split(/\s+/).length/200)); p.insertAdjacentHTML('beforeend',`<div class="num">${min} min de lectura</div><div class="orn">♥</div>`);
+    if (c.verso){ const q = document.createElement('blockquote'); q.textContent = c.verso; const s = document.createElement('span'); s.textContent = c.ref; q.append(s); p.append(q); }
+    c.ps.forEach(t => { const e = document.createElement('p'); e.textContent = t; if (/^—/.test(t)) e.className='dl'; p.append(e); });
+    const todos = leidos.size; setTimeout(()=>dice(i%3===0 ? 'Mira cómo brillan tus ojos mientras lees ✨' : todos>3 ? '¡Ya llevas varios capítulos! 💕' : 'Qué bonito capítulo… 🌹'),1200);
+  }
+  $('pagina').style.fontSize = tam+'px';
+  $('ant').disabled = i===0; $('sig').disabled = i===caps.length-1;
+  ver('rd'); pintaLista();
+}
+addEventListener('scroll',()=>{ const h=document.documentElement; $('barra').style.width = $('rd').classList.contains('on') ? (scrollY/Math.max(1,h.scrollHeight-innerHeight)*100)+'%' : '0'; });
+$('atras').onclick = () => ver('lib');
+$('ant').onclick = () => abre(actual-1);
+$('sig').onclick = () => abre(actual+1);
+$('mas').onclick = () => { tam=Math.min(30,tam+2); $('pagina').style.fontSize=tam+'px'; };
+$('menos').onclick = () => { tam=Math.max(15,tam-2); $('pagina').style.fontSize=tam+'px'; };
+
+/* ===== EXPERIENCIA AVANZADA =====
+   Arquitectura: estado (caps/leidos/tam/tema) → PDF.js extrae y estructura → render por pantallas.
+   Efectos con Web Animations API y CSS custom properties; sin dependencias extra. */
+const reducido = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const TEMAS = ['marfil','sepia','noche'], raiz = document.documentElement;
+tam = carga('tam', 20); raiz.dataset.tema = carga('tema','marfil');
+
+/* Transición "eclipse": un círculo oscuro nace donde tocas y cubre la pantalla */
+function eclipse(cambio, ev){
+  if (reducido) return cambio();
+  const v = $('velo'), x = ev?.clientX ?? innerWidth/2, y = ev?.clientY ?? innerHeight/2;
+  v.style.display = 'block';
+  v.animate([{clipPath:`circle(0px at ${x}px ${y}px)`},{clipPath:`circle(150vmax at ${x}px ${y}px)`}],{duration:750,easing:'cubic-bezier(.7,0,.3,1)',fill:'forwards'})
+   .onfinish = () => { cambio(); v.animate([{opacity:1},{opacity:0}],{duration:700,fill:'forwards'})
+   .onfinish = () => { v.getAnimations().forEach(a=>a.cancel()); v.style.display='none'; }; };
+}
+const chispa = (x,y,txt,cls) => { const e=document.createElement('span'); e.className=cls; e.textContent=txt; e.style.left=x+'px'; e.style.top=y+'px'; document.body.append(e); return e; };
+function estallido(x,y){ if (reducido) return;
+  for (let i=0;i<10;i++){ const e=chispa(x,y,'♥','hb'), a=i/10*6.283, d=45+Math.random()*45;
+    e.animate([{transform:'scale(.4)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d-30}px) scale(1.2)`,opacity:0}],{duration:900,easing:'ease-out'}).onfinish = () => e.remove(); } }
+$('mascota').addEventListener('click', e => estallido(e.clientX, e.clientY));
+
+/* Puntero: paralaje, estela dorada y ojos de Lunita que te siguen */
+const ojos = [...document.querySelectorAll('#mascota svg circle')].filter(c => ['5.5','2'].includes(c.getAttribute('r')));
+let ult = 0;
+addEventListener('pointermove', e => {
+  const nx = e.clientX/innerWidth - .5, ny = e.clientY/innerHeight - .5;
+  raiz.style.setProperty('--mx', nx); raiz.style.setProperty('--my', ny);
+  ojos.forEach(c => c.style.translate = `${nx*5}px ${ny*4}px`);
+  if (reducido || e.pointerType !== 'mouse' || e.timeStamp - ult < 45) return; ult = e.timeStamp;
+  const s = chispa(e.clientX, e.clientY, '', 'sp');
+  s.animate([{opacity:.9,transform:'scale(1)'},{opacity:0,transform:'translateY(18px) scale(.2)'}],{duration:700}).onfinish = () => s.remove();
+});
+
+/* Portada con inclinación 3D según el puntero */
+const pt = $('portada');
+pt.addEventListener('pointermove', e => { const r = pt.getBoundingClientRect(), c = pt.firstChild; if (!c || e.pointerType!=='mouse') return;
+  c.style.transform = `rotateY(${((e.clientX-r.left)/r.width-.5)*18}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*12}deg) scale(1.02)`; });
+pt.addEventListener('pointerleave', () => { if (pt.firstChild) pt.firstChild.style.transform = ''; });
+
+/* Lectura: temas, tamaño persistente, teclado y gestos táctiles */
+$('tema').onclick = () => { const t = TEMAS[(TEMAS.indexOf(raiz.dataset.tema)+1)%3]; raiz.dataset.tema = t; guarda('tema', t); dice(t==='noche' ? 'Modo noche: ideal bajo las estrellas 🌙' : 'Tema '+t, 3500); };
+$('mas').onclick = () => { tam = Math.min(30,tam+2); guarda('tam',tam); $('pagina').style.fontSize = tam+'px'; };
+$('menos').onclick = () => { tam = Math.max(15,tam-2); guarda('tam',tam); $('pagina').style.fontSize = tam+'px'; };
+addEventListener('keydown', e => { if (!$('rd').classList.contains('on')) return;
+  if (e.key==='ArrowRight' && !$('sig').disabled) $('sig').click();
+  if (e.key==='ArrowLeft' && !$('ant').disabled) $('ant').click();
+  if (e.key==='Escape') ver('lib'); });
+let t0; $('rd').addEventListener('touchstart', e => t0 = e.changedTouches[0], {passive:true});
+$('rd').addEventListener('touchend', e => { const t = e.changedTouches[0], dx = t.clientX-t0.clientX, dy = t.clientY-t0.clientY;
+  if (Math.abs(dx) > 80 && Math.abs(dy) < 50) $(dx < 0 ? 'sig' : 'ant').click(); }, {passive:true});
+
+/* Firma del autor */
+$('firma').textContent = `Diseñado y programado con amor por ${CFG.de}`;
+console.log('%c♥ En el eclipse de tus ojos — hecho a mano por '+CFG.de, 'color:#ecc47e;font:italic 18px Georgia');
+
+/* arranque */
+(async () => {
+  try {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    caps = armar(await leerPdf(CFG.pdf));
+    if (!caps.length) throw new Error('vacío');
+    $('cargando').style.display = 'none'; pintaLista();
+  } catch(e){
+    $('cargando').style.display = 'none'; const er = $('err'); er.style.display = 'block';
+    er.textContent = `No pude abrir "${CFG.pdf}". Revisa que el PDF esté en la misma carpeta que index.html y que abras la página desde su enlace de GitHub Pages (no haciendo doble clic en el archivo).`;
+  }
+})();
+</script>
+</body>
+</html>

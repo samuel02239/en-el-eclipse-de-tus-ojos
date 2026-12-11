@@ -1,0 +1,9 @@
+Opcional: pon aquí un archivo de música propio (MP3 u OGG) que tengas permiso de usar.
+
+Luego, en js/config.js:
+
+  audio: { musica: 'assets/audio/mi-cancion.mp3', volumen: 0.55, efectos: true }
+
+Si lo dejas vacío (musica: ''), suena una música instrumental original
+generada en el navegador. El sonido siempre empieza apagado y solo se
+activa cuando se toca el botón de sonido.
